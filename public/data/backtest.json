@@ -724,6 +724,338 @@
   ],
   "grouped_records": [
     {
+      "scan_date": "20261201",
+      "periods": {
+        "T1": {
+          "label": "T+1",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 49.95,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3673",
+              "name": "TPK-KY",
+              "entry": 53.2,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3622",
+              "name": "洋華",
+              "entry": 41.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2610",
+              "name": "華航",
+              "entry": 22.85,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6271",
+              "name": "同欣電",
+              "entry": 204.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2316",
+              "name": "楠梓電",
+              "entry": 128.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2472",
+              "name": "立隆電",
+              "entry": 149.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2428",
+              "name": "興勤",
+              "entry": 159.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "4915",
+              "name": "致伸",
+              "entry": 44.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2355",
+              "name": "敬鵬",
+              "entry": 65.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        },
+        "T3": {
+          "label": "T+3",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 49.95,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3673",
+              "name": "TPK-KY",
+              "entry": 53.2,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3622",
+              "name": "洋華",
+              "entry": 41.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2610",
+              "name": "華航",
+              "entry": 22.85,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6271",
+              "name": "同欣電",
+              "entry": 204.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2316",
+              "name": "楠梓電",
+              "entry": 128.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2472",
+              "name": "立隆電",
+              "entry": 149.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2428",
+              "name": "興勤",
+              "entry": 159.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "4915",
+              "name": "致伸",
+              "entry": 44.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2355",
+              "name": "敬鵬",
+              "entry": 65.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        },
+        "T5": {
+          "label": "T+5",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 49.95,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3673",
+              "name": "TPK-KY",
+              "entry": 53.2,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "3622",
+              "name": "洋華",
+              "entry": 41.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2610",
+              "name": "華航",
+              "entry": 22.85,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6271",
+              "name": "同欣電",
+              "entry": 204.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2316",
+              "name": "楠梓電",
+              "entry": 128.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2472",
+              "name": "立隆電",
+              "entry": 149.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2428",
+              "name": "興勤",
+              "entry": 159.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "4915",
+              "name": "致伸",
+              "entry": 44.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2355",
+              "name": "敬鵬",
+              "entry": 65.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "scan_date": "20261130",
       "periods": {
         "T1": {
@@ -25650,39 +25982,65 @@
           "stocks": []
         }
       }
-    },
-    {
-      "scan_date": "20260723",
-      "periods": {
-        "T1": {
-          "label": "T+1",
-          "backtest_date": null,
-          "win_rate": null,
-          "avg_return": null,
-          "pending": true,
-          "stocks": []
-        },
-        "T3": {
-          "label": "T+3",
-          "backtest_date": null,
-          "win_rate": null,
-          "avg_return": null,
-          "pending": true,
-          "stocks": []
-        },
-        "T5": {
-          "label": "T+5",
-          "backtest_date": null,
-          "win_rate": null,
-          "avg_return": null,
-          "pending": true,
-          "stocks": []
-        }
-      }
     }
   ],
-  "last_updated": "2026-11-30T19:11:47.048418+08:00",
+  "last_updated": "2026-12-01T07:07:36.310219+08:00",
   "history": [
+    {
+      "date": "2026/12/01",
+      "results": {
+        "2618": {
+          "name": "長榮航",
+          "score": 89.92,
+          "close": 49.95
+        },
+        "3673": {
+          "name": "TPK-KY",
+          "score": 89.32,
+          "close": 53.2
+        },
+        "3622": {
+          "name": "洋華",
+          "score": 88.79,
+          "close": 41.65
+        },
+        "2610": {
+          "name": "華航",
+          "score": 88.06,
+          "close": 22.85
+        },
+        "6271": {
+          "name": "同欣電",
+          "score": 87.96,
+          "close": 204.0
+        },
+        "2316": {
+          "name": "楠梓電",
+          "score": 87.72,
+          "close": 128.5
+        },
+        "2472": {
+          "name": "立隆電",
+          "score": 87.05,
+          "close": 149.0
+        },
+        "2428": {
+          "name": "興勤",
+          "score": 86.82,
+          "close": 159.5
+        },
+        "4915": {
+          "name": "致伸",
+          "score": 86.53,
+          "close": 44.8
+        },
+        "2355": {
+          "name": "敬鵬",
+          "score": 86.34,
+          "close": 65.1
+        }
+      }
+    },
     {
       "date": "2026/11/30",
       "scan_date": "20261127",
@@ -29722,22 +30080,6 @@
     },
     {
       "date": "2026/07/29",
-      "results": {}
-    },
-    {
-      "date": "2026/07/28",
-      "results": {}
-    },
-    {
-      "date": "2026/07/27",
-      "results": {}
-    },
-    {
-      "date": "2026/07/24",
-      "results": {}
-    },
-    {
-      "date": "2026/07/23",
       "results": {}
     }
   ],

@@ -1,5 +1,30 @@
 [
   {
+    "scan_date": "20261130",
+    "captured_at": "2026-12-01T07:08:35.931616+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3541",
+        "name": "西柏",
+        "entry_price": 20.3,
+        "change_pct": 3.84,
+        "total_score": 88,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -15.94,
+        "capital_yi": 5.63
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261127",
     "captured_at": "2026-11-28T03:40:12.975910+08:00",
     "scan_type": "main_uptrend",
