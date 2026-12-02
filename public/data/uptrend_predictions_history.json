@@ -1,5 +1,96 @@
 [
   {
+    "scan_date": "20261201",
+    "captured_at": "2026-12-02T15:23:12.056662+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3541",
+        "name": "西柏",
+        "entry_price": 21.5,
+        "change_pct": 5.91,
+        "total_score": 88,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -9.66,
+        "capital_yi": 5.63
+      },
+      {
+        "stock_id": "3354",
+        "name": "律勝",
+        "entry_price": 32.0,
+        "change_pct": 9.97,
+        "total_score": 85,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -30.36,
+        "capital_yi": 7.01
+      },
+      {
+        "stock_id": "2061",
+        "name": "風青",
+        "entry_price": 56.1,
+        "change_pct": 8.72,
+        "total_score": 83,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -3.77,
+        "capital_yi": 5.74
+      },
+      {
+        "stock_id": "8227",
+        "name": "巨有科技",
+        "entry_price": 219.5,
+        "change_pct": 3.78,
+        "total_score": 83,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -20.9,
+        "capital_yi": 3.95
+      },
+      {
+        "stock_id": "8383",
+        "name": "千附",
+        "entry_price": 61.1,
+        "change_pct": 4.62,
+        "total_score": 81,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -11.58,
+        "capital_yi": 11.38
+      },
+      {
+        "stock_id": "1586",
+        "name": "和勤",
+        "entry_price": 16.7,
+        "change_pct": -0.3,
+        "total_score": 68,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -7.22,
+        "capital_yi": 12.95
+      },
+      {
+        "stock_id": "7777",
+        "name": "能率亞洲",
+        "entry_price": 24.65,
+        "change_pct": 4.67,
+        "total_score": 68,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -27.92,
+        "capital_yi": 20.26
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261130",
     "captured_at": "2026-12-01T07:42:46.635161+08:00",
     "scan_type": "main_uptrend",
