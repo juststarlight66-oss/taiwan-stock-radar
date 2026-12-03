@@ -1,5 +1,41 @@
 [
   {
+    "scan_date": "20261203",
+    "captured_at": "2026-12-03T20:15:14.967367+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "9949",
+        "name": "琉園",
+        "entry_price": 25.05,
+        "change_pct": 4.16,
+        "total_score": 93,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": 4.37,
+        "capital_yi": 4.49
+      },
+      {
+        "stock_id": "6829",
+        "name": "千附精密",
+        "entry_price": 161.5,
+        "change_pct": -3.58,
+        "total_score": 75,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -20.83,
+        "capital_yi": 5.92
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261201",
     "captured_at": "2026-12-02T16:15:48.864484+08:00",
     "scan_type": "main_uptrend",
