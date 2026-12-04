@@ -1,5 +1,173 @@
 [
   {
+    "scan_date": "20261204",
+    "captured_at": "2026-12-05T02:27:27.425229+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "1110",
+        "name": "東泥",
+        "entry_price": 13.9,
+        "change_pct": 0.36,
+        "total_score": 80,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -3.47,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "5905",
+        "name": "南仁湖",
+        "entry_price": 6.35,
+        "change_pct": 7.08,
+        "total_score": 78,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -10.81,
+        "capital_yi": 28.16
+      },
+      {
+        "stock_id": "2548",
+        "name": "華固",
+        "entry_price": 98.1,
+        "change_pct": 1.55,
+        "total_score": 76,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": 6.17,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "8040",
+        "name": "九暘",
+        "entry_price": 66.8,
+        "change_pct": -1.47,
+        "total_score": 75,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -14.47,
+        "capital_yi": 9.64
+      },
+      {
+        "stock_id": "1517",
+        "name": "利奇",
+        "entry_price": 10.15,
+        "change_pct": 1.5,
+        "total_score": 75,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -1.46,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "4739",
+        "name": "康普",
+        "entry_price": 67.9,
+        "change_pct": 1.04,
+        "total_score": 75,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -15.34,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "9105",
+        "name": "泰金寶-DR",
+        "entry_price": 6.36,
+        "change_pct": -6.47,
+        "total_score": 75,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -26.47,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "9939",
+        "name": "宏全",
+        "entry_price": 123.5,
+        "change_pct": 2.92,
+        "total_score": 75,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -2.76,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "2515",
+        "name": "中工",
+        "entry_price": 9.99,
+        "change_pct": 2.25,
+        "total_score": 70,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -14.62,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "3703",
+        "name": "欣陸",
+        "entry_price": 21.25,
+        "change_pct": 1.67,
+        "total_score": 70,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": 2.41,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "2352",
+        "name": "佳世達",
+        "entry_price": 26.4,
+        "change_pct": -1.68,
+        "total_score": 65,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -10.2,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "3528",
+        "name": "安馳",
+        "entry_price": 61.5,
+        "change_pct": -0.65,
+        "total_score": 65,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -23.22,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "9958",
+        "name": "世紀鋼",
+        "entry_price": 57.3,
+        "change_pct": -3.7,
+        "total_score": 65,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -34.59,
+        "capital_yi": 99
+      },
+      {
+        "stock_id": "6994",
+        "name": "富威電力",
+        "entry_price": 17.05,
+        "change_pct": 0.89,
+        "total_score": 60,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -35.17,
+        "capital_yi": 99
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261203",
     "captured_at": "2026-12-03T20:54:35.859510+08:00",
     "scan_type": "main_uptrend",
