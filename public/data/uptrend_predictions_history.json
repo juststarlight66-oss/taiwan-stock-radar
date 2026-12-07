@@ -1,5 +1,74 @@
 [
   {
+    "scan_date": "20261207",
+    "captured_at": "2026-12-08T07:30:59.040606+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3689",
+        "name": "湧德",
+        "entry_price": 95.4,
+        "change_pct": 6.47,
+        "total_score": 90,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -15.2,
+        "capital_yi": 8.95
+      },
+      {
+        "stock_id": "6263",
+        "name": "普萊德",
+        "entry_price": 151.5,
+        "change_pct": -1.62,
+        "total_score": 88,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -10.36,
+        "capital_yi": 6.25
+      },
+      {
+        "stock_id": "5905",
+        "name": "南仁湖",
+        "entry_price": 6.36,
+        "change_pct": 0.16,
+        "total_score": 81,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -10.67,
+        "capital_yi": 28.16
+      },
+      {
+        "stock_id": "1336",
+        "name": "台翰",
+        "entry_price": 15.25,
+        "change_pct": 5.54,
+        "total_score": 80,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -15.04,
+        "capital_yi": 7.76
+      },
+      {
+        "stock_id": "6218",
+        "name": "豪勉",
+        "entry_price": 35.5,
+        "change_pct": -0.98,
+        "total_score": 70,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -29.56,
+        "capital_yi": 6.43
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261204",
     "captured_at": "2026-12-05T03:28:17.712197+08:00",
     "scan_type": "main_uptrend",
