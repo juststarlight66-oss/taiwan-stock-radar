@@ -1,5 +1,74 @@
 [
   {
+    "scan_date": "20261208",
+    "captured_at": "2026-12-09T05:53:48.764087+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3689",
+        "name": "湧德",
+        "entry_price": 95.3,
+        "change_pct": -0.1,
+        "total_score": 98,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -14.14,
+        "capital_yi": 8.95
+      },
+      {
+        "stock_id": "5302",
+        "name": "太欣",
+        "entry_price": 7.76,
+        "change_pct": 9.92,
+        "total_score": 85,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -17.71,
+        "capital_yi": 15.99
+      },
+      {
+        "stock_id": "3219",
+        "name": "倚強科",
+        "entry_price": 88.6,
+        "change_pct": 8.85,
+        "total_score": 80,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -14.4,
+        "capital_yi": 7.18
+      },
+      {
+        "stock_id": "4162",
+        "name": "智擎",
+        "entry_price": 50.5,
+        "change_pct": 8.6,
+        "total_score": 78,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -9.66,
+        "capital_yi": 14.37
+      },
+      {
+        "stock_id": "3088",
+        "name": "艾訊",
+        "entry_price": 110.5,
+        "change_pct": 3.76,
+        "total_score": 73,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -6.36,
+        "capital_yi": 11.3
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261207",
     "captured_at": "2026-12-08T08:03:52.527142+08:00",
     "scan_type": "main_uptrend",

@@ -21,6 +21,11 @@
   "last_updated": "2026-12-08T19:08:08.873702+08:00",
   "scans": [
     {
+      "date": "20261209",
+      "file": "scan_result_20261209.json",
+      "scan_time": "05:52:41"
+    },
+    {
       "date": "20261208",
       "file": "scan_result_20261208.json",
       "scan_time": "16:59:24",
@@ -323,24 +328,9 @@
       "date": "20260918",
       "file": "scan_result_20260918.json",
       "scan_time": "21:56:29"
-    },
-    {
-      "date": "20260917",
-      "file": "scan_result_20260917.json",
-      "scan_time": "22:41:49"
-    },
-    {
-      "date": "20260916",
-      "file": "scan_result_20260916.json",
-      "scan_time": "22:36:22"
-    },
-    {
-      "date": "20260915",
-      "file": "scan_result_20260915.json",
-      "scan_time": "22:35:34"
     }
   ],
-  "updated_at": "2026-12-08T19:08:08.873702+08:00",
+  "updated_at": "2026-12-09T05:52:41.435454+08:00",
   "dates": [
     "20261208",
     "20261207",
