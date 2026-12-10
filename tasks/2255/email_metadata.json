@@ -1,11 +1,11 @@
 {
   "to": "juststarlight66@gmail.com",
-  "subject": "【台股掃描報告】2026/12/09 | Top 10 推薦 | 掃描1953檔",
+  "subject": "【台股掃描報告】2026/12/10 | Top 10 推薦 | 掃描1964檔",
   "html_path": "/home/nebula/projects/juststarlight66-oss/taiwan-stock-radar/tasks/2255/report_v5.html",
-  "scan_date": "20261209",
-  "scanned_count": 1953,
+  "scan_date": "20261210",
+  "scanned_count": 1964,
   "top10_count": 10,
   "backtest_avg_return": 0,
   "backtest_win_rate": 0,
-  "generated_at": "2026-12-09T19:21:11.837413+08:00"
+  "generated_at": "2026-12-10T20:54:33.837627+08:00"
 }
