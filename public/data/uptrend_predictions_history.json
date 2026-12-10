@@ -1,5 +1,74 @@
 [
   {
+    "scan_date": "20261209",
+    "captured_at": "2026-12-10T08:31:47.267126+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3297",
+        "name": "杭特",
+        "entry_price": 25.35,
+        "change_pct": -5.59,
+        "total_score": 96,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -11.52,
+        "capital_yi": 3.6
+      },
+      {
+        "stock_id": "6465",
+        "name": "威潤",
+        "entry_price": 39.6,
+        "change_pct": 5.18,
+        "total_score": 90,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -4.23,
+        "capital_yi": 5.91
+      },
+      {
+        "stock_id": "6588",
+        "name": "東典光電",
+        "entry_price": 79.5,
+        "change_pct": 0.38,
+        "total_score": 83,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -12.06,
+        "capital_yi": 3.47
+      },
+      {
+        "stock_id": "3078",
+        "name": "僑威",
+        "entry_price": 33.5,
+        "change_pct": 6.69,
+        "total_score": 78,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -25.8,
+        "capital_yi": 22.74
+      },
+      {
+        "stock_id": "5302",
+        "name": "太欣",
+        "entry_price": 7.43,
+        "change_pct": -4.25,
+        "total_score": 68,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -21.79,
+        "capital_yi": 15.99
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261208",
     "captured_at": "2026-12-09T06:05:35.104941+08:00",
     "scan_type": "main_uptrend",
