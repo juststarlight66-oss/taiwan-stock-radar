@@ -1,7 +1,7 @@
 [
   {
     "scan_date": "20261210",
-    "captured_at": "2026-12-11T11:05:45.018645+08:00",
+    "captured_at": "2026-12-11T11:52:40.360829+08:00",
     "scan_type": "main_uptrend",
     "top40": [
       {
@@ -678,7 +678,9 @@
         "t1_close": 14.0,
         "t1_return": 0.72,
         "t3_close": 13.85,
-        "t3_return": -0.36
+        "t3_return": -0.36,
+        "t5_close": 13.8,
+        "t5_return": -0.72
       },
       {
         "stock_id": "5905",
