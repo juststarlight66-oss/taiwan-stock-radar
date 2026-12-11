@@ -1,11 +1,35 @@
 {
   "scan_type": "reversal_momentum",
-  "scanned_at": "2026-12-10 08:30:04",
+  "scanned_at": "2026-12-11 11:04:13",
   "strategy": "策略B：60分K起漲偵測",
   "description": "平盤蕴力蕴穌+爆量發動+收強三條件共振的起漲點股票",
   "filter": "平盤<10%+量比>1.2x+收在高低上半段",
-  "scanned_count": 1953,
-  "pre_filtered": 388,
-  "qualified_count": 0,
-  "stocks": []
+  "scanned_count": 1964,
+  "pre_filtered": 439,
+  "qualified_count": 1,
+  "stocks": [
+    {
+      "stock_id": "1210",
+      "name": "大成",
+      "sector": "食品工業",
+      "market": "TSE",
+      "score": 65,
+      "day_change_pct": 1.55,
+      "chips_score": 47.0,
+      "vol_ratio": 1.99,
+      "range_5d_pct": 2.54,
+      "close_position": 0.86,
+      "entry": 52.5,
+      "target_1": 55.12,
+      "target_2": 57.75,
+      "stop_loss": 50.4,
+      "signals": [
+        "起漲偵測",
+        "量比2.0x",
+        "橫盤2.5%",
+        "收最高"
+      ],
+      "signal_count": 4
+    }
+  ]
 }
