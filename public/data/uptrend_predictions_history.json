@@ -1,5 +1,52 @@
 [
   {
+    "scan_date": "20261214",
+    "captured_at": "2026-12-15T15:21:40.250453+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "3147",
+        "name": "大綜",
+        "entry_price": 308.5,
+        "change_pct": 9.01,
+        "total_score": 81,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -1.59,
+        "capital_yi": 4.37
+      },
+      {
+        "stock_id": "6163",
+        "name": "華電網",
+        "entry_price": 39.6,
+        "change_pct": 6.45,
+        "total_score": 73,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -3.77,
+        "capital_yi": 14.88
+      },
+      {
+        "stock_id": "3680",
+        "name": "家登",
+        "entry_price": 368.5,
+        "change_pct": 2.79,
+        "total_score": 70,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -22.87,
+        "capital_yi": 9.62
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261211",
     "captured_at": "2026-12-12T11:45:02.091725+08:00",
     "scan_type": "main_uptrend",
