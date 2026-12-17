@@ -1,5 +1,107 @@
 [
   {
+    "scan_date": "20261217",
+    "captured_at": "2026-12-18T00:13:19.194696+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "6741",
+        "name": "91APP*-KY",
+        "entry_price": 43.05,
+        "change_pct": 9.96,
+        "total_score": 90,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -4.33,
+        "capital_yi": 6.03
+      },
+      {
+        "stock_id": "4157",
+        "name": "太景*-KY",
+        "entry_price": 8.05,
+        "change_pct": -0.86,
+        "total_score": 88,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": 2.03,
+        "capital_yi": 0.21
+      },
+      {
+        "stock_id": "1595",
+        "name": "川寶",
+        "entry_price": 56.0,
+        "change_pct": 0.36,
+        "total_score": 83,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -11.11,
+        "capital_yi": 5.76
+      },
+      {
+        "stock_id": "4510",
+        "name": "高鋒",
+        "entry_price": 38.7,
+        "change_pct": 9.63,
+        "total_score": 83,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": 3.89,
+        "capital_yi": 10.9
+      },
+      {
+        "stock_id": "8227",
+        "name": "巨有科技",
+        "entry_price": 187.0,
+        "change_pct": 5.06,
+        "total_score": 83,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -3.36,
+        "capital_yi": 3.95
+      },
+      {
+        "stock_id": "5443",
+        "name": "均豪",
+        "entry_price": 76.5,
+        "change_pct": 5.52,
+        "total_score": 80,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -6.02,
+        "capital_yi": 16.47
+      },
+      {
+        "stock_id": "3221",
+        "name": "台嘉碩",
+        "entry_price": 39.25,
+        "change_pct": 7.83,
+        "total_score": 78,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": 1.55,
+        "capital_yi": 10.5
+      },
+      {
+        "stock_id": "3088",
+        "name": "艾訊",
+        "entry_price": 108.5,
+        "change_pct": 6.9,
+        "total_score": 76,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": 3.83,
+        "capital_yi": 11.3
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261216",
     "captured_at": "2026-12-17T04:02:45.025977+08:00",
     "scan_type": "main_uptrend",
