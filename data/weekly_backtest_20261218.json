@@ -1,0 +1,302 @@
+{
+  "report_date": "20261217",
+  "report_type": "weekly_backtest",
+  "generated_at": "2026-12-18T14:51:26+08:00",
+  "week_ending": "2026-12-18",
+  "scan_days_this_week": [
+    "20261214",
+    "20261215",
+    "20261216",
+    "20261217"
+  ],
+  "summary": {
+    "total_recommendations": 10,
+    "scanned_stocks": 1987,
+    "top_sectors": [],
+    "avg_score": 95.17
+  },
+  "power_combo_indicators": {
+    "description": "三燈號指標 - T+N 追蹤框架",
+    "t1_win_rate": 33.3,
+    "t1_samples": 15,
+    "t3_win_rate": null,
+    "t3_samples": 0,
+    "t5_win_rate": null,
+    "t5_samples": 0,
+    "avg_t5_return": null,
+    "stop_loss_triggers": 0,
+    "note": "基於 36 筆歷史推薦的 T+N 追蹤數據"
+  },
+  "weekly_top10": [
+    {
+      "stock_id": "3005",
+      "name": "神基",
+      "entry_date": "20261217",
+      "entry_price": 110.0,
+      "stop_loss": 105.6,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 0.0,
+        "win": false,
+        "date": "20261218",
+        "close": 110.0
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 102.64,
+      "close": 110.0,
+      "change_pct": 3.77,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "3706",
+      "name": "神達",
+      "entry_date": "20261217",
+      "entry_price": 64.0,
+      "stop_loss": 61.44,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 2.03,
+        "win": true,
+        "date": "20261218",
+        "close": 65.3
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 100.3,
+      "close": 64.0,
+      "change_pct": 5.26,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2607",
+      "name": "榮運",
+      "entry_date": "20261217",
+      "entry_price": 56.8,
+      "stop_loss": 54.53,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": -2.46,
+        "win": false,
+        "date": "20261218",
+        "close": 55.4
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 96.09,
+      "close": 56.8,
+      "change_pct": 4.6,
+      "sector": "航運業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2364",
+      "name": "倫飛",
+      "entry_date": "20261217",
+      "entry_price": 49.5,
+      "stop_loss": 47.52,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 1.41,
+        "win": true,
+        "date": "20261218",
+        "close": 50.2
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 94.64,
+      "close": 49.5,
+      "change_pct": 4.87,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2357",
+      "name": "華碩",
+      "entry_date": "20261217",
+      "entry_price": 759.0,
+      "stop_loss": 728.64,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 1.19,
+        "win": true,
+        "date": "20261218",
+        "close": 768.0
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 94.46,
+      "close": 759.0,
+      "change_pct": 2.99,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "3022",
+      "name": "威強電",
+      "entry_date": "20261217",
+      "entry_price": 87.3,
+      "stop_loss": 83.81,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 6.07,
+        "win": true,
+        "date": "20261218",
+        "close": 92.6
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 93.14,
+      "close": 87.3,
+      "change_pct": 9.95,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2377",
+      "name": "微星",
+      "entry_date": "20261217",
+      "entry_price": 125.0,
+      "stop_loss": 120.0,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 2.4,
+        "win": true,
+        "date": "20261218",
+        "close": 128.0
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 93.14,
+      "close": 125.0,
+      "change_pct": 4.17,
+      "sector": "電腦及週邊設備業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2347",
+      "name": "聯強",
+      "entry_date": "20261217",
+      "entry_price": 74.9,
+      "stop_loss": 71.9,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": -1.34,
+        "win": false,
+        "date": "20261218",
+        "close": 73.9
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 92.88,
+      "close": 74.9,
+      "change_pct": 2.6,
+      "sector": "電子通路業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2385",
+      "name": "群光",
+      "entry_date": "20261217",
+      "entry_price": 94.0,
+      "stop_loss": 90.24,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": 0.64,
+        "win": true,
+        "date": "20261218",
+        "close": 94.6
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 92.4,
+      "close": 94.0,
+      "change_pct": 0.21,
+      "sector": "電子零組件業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2451",
+      "name": "創見",
+      "entry_date": "20261217",
+      "entry_price": 264.5,
+      "stop_loss": 253.92,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": -1.51,
+        "win": false,
+        "date": "20261218",
+        "close": 260.5
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 92.04,
+      "close": 264.5,
+      "change_pct": 9.98,
+      "sector": "半導體業",
+      "sector_boost": 0
+    }
+  ]
+}
