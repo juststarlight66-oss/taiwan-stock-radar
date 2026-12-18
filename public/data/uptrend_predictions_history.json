@@ -1,5 +1,118 @@
 [
   {
+    "scan_date": "20261218",
+    "captured_at": "2026-12-19T00:07:35.628901+08:00",
+    "scan_type": "main_uptrend",
+    "top40": [
+      {
+        "stock_id": "5508",
+        "name": "永信建",
+        "entry_price": 49.0,
+        "change_pct": 6.41,
+        "total_score": 86,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": 2.19,
+        "capital_yi": 21.74
+      },
+      {
+        "stock_id": "6186",
+        "name": "新潤",
+        "entry_price": 29.7,
+        "change_pct": 0.51,
+        "total_score": 86,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": 9.39,
+        "capital_yi": 22.69
+      },
+      {
+        "stock_id": "3217",
+        "name": "優群",
+        "entry_price": 98.1,
+        "change_pct": 0.31,
+        "total_score": 85,
+        "signal_3": true,
+        "signal_1": false,
+        "chg_30d": -9.17,
+        "capital_yi": 9.01
+      },
+      {
+        "stock_id": "6741",
+        "name": "91APP*-KY",
+        "entry_price": 41.4,
+        "change_pct": -3.83,
+        "total_score": 78,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -5.37,
+        "capital_yi": 6.03
+      },
+      {
+        "stock_id": "4966",
+        "name": "譜瑞-KY",
+        "entry_price": 365.5,
+        "change_pct": -1.35,
+        "total_score": 73,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": -5.19,
+        "capital_yi": 7.9
+      },
+      {
+        "stock_id": "8088",
+        "name": "品安",
+        "entry_price": 38.6,
+        "change_pct": 0.0,
+        "total_score": 73,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": 8.12,
+        "capital_yi": 6.09
+      },
+      {
+        "stock_id": "3234",
+        "name": "光環",
+        "entry_price": 125.0,
+        "change_pct": -0.4,
+        "total_score": 71,
+        "signal_3": false,
+        "signal_1": true,
+        "chg_30d": 8.7,
+        "capital_yi": 12.73
+      },
+      {
+        "stock_id": "8155",
+        "name": "博智",
+        "entry_price": 167.5,
+        "change_pct": -4.29,
+        "total_score": 70,
+        "signal_3": true,
+        "signal_1": true,
+        "chg_30d": -24.04,
+        "capital_yi": 6.29
+      },
+      {
+        "stock_id": "4979",
+        "name": "華星光",
+        "entry_price": 270.0,
+        "change_pct": 2.08,
+        "total_score": 68,
+        "signal_3": false,
+        "signal_1": false,
+        "chg_30d": -14.83,
+        "capital_yi": 14.29
+      }
+    ],
+    "t1_return": null,
+    "t1_check_date": null,
+    "t3_return": null,
+    "t3_check_date": null,
+    "t5_return": null,
+    "t5_check_date": null,
+    "win": null
+  },
+  {
     "scan_date": "20261217",
     "captured_at": "2026-12-18T00:57:52.259453+08:00",
     "scan_type": "main_uptrend",
