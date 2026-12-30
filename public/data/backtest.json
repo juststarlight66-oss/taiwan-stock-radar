@@ -724,6 +724,338 @@
   ],
   "grouped_records": [
     {
+      "scan_date": "20261231",
+      "periods": {
+        "T1": {
+          "label": "T+1",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2609",
+              "name": "陽明",
+              "entry": 62.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 47.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2010",
+              "name": "春源",
+              "entry": 22.25,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6505",
+              "name": "台塑化",
+              "entry": 82.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2603",
+              "name": "長榮",
+              "entry": 269.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2637",
+              "name": "慧洋-KY",
+              "entry": 92.6,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2385",
+              "name": "群光",
+              "entry": 103.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2031",
+              "name": "新光鋼",
+              "entry": 42.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2605",
+              "name": "新興",
+              "entry": 32.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2615",
+              "name": "萬海",
+              "entry": 108.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        },
+        "T3": {
+          "label": "T+3",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2609",
+              "name": "陽明",
+              "entry": 62.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 47.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2010",
+              "name": "春源",
+              "entry": 22.25,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6505",
+              "name": "台塑化",
+              "entry": 82.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2603",
+              "name": "長榮",
+              "entry": 269.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2637",
+              "name": "慧洋-KY",
+              "entry": 92.6,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2385",
+              "name": "群光",
+              "entry": 103.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2031",
+              "name": "新光鋼",
+              "entry": 42.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2605",
+              "name": "新興",
+              "entry": 32.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2615",
+              "name": "萬海",
+              "entry": 108.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        },
+        "T5": {
+          "label": "T+5",
+          "backtest_date": null,
+          "win_rate": null,
+          "avg_return": null,
+          "pending": true,
+          "stocks": [
+            {
+              "stock_id": "2609",
+              "name": "陽明",
+              "entry": 62.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2618",
+              "name": "長榮航",
+              "entry": 47.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2010",
+              "name": "春源",
+              "entry": 22.25,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "6505",
+              "name": "台塑化",
+              "entry": 82.1,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2603",
+              "name": "長榮",
+              "entry": 269.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2637",
+              "name": "慧洋-KY",
+              "entry": 92.6,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2385",
+              "name": "群光",
+              "entry": 103.0,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2031",
+              "name": "新光鋼",
+              "entry": 42.65,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2605",
+              "name": "新興",
+              "entry": 32.8,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            },
+            {
+              "stock_id": "2615",
+              "name": "萬海",
+              "entry": 108.5,
+              "close": null,
+              "return_pct": null,
+              "hit_target": null,
+              "hit_stoploss": null,
+              "pending": true
+            }
+          ]
+        }
+      }
+    },
+    {
       "scan_date": "20261230",
       "periods": {
         "T1": {
@@ -31223,342 +31555,65 @@
           ]
         }
       }
-    },
-    {
-      "scan_date": "20260826",
-      "periods": {
-        "T1": {
-          "label": "T+1",
-          "backtest_date": "20260827",
-          "win_rate": 60.0,
-          "avg_return": 0.55,
-          "pending": false,
-          "stocks": [
-            {
-              "stock_id": "3673",
-              "name": "TPK-KY",
-              "entry": 68.1,
-              "close": 67.5,
-              "return_pct": -0.88,
-              "hit_target": false,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "2393",
-              "name": "億光",
-              "entry": 66.8,
-              "close": 66.5,
-              "return_pct": -0.45,
-              "hit_target": false,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "2069",
-              "name": "運錩",
-              "entry": 21.8,
-              "close": 21.85,
-              "return_pct": 0.23,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "1203",
-              "name": "味王",
-              "entry": 46.9,
-              "close": 46.0,
-              "return_pct": -1.92,
-              "hit_target": false,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "1339",
-              "name": "昭輝",
-              "entry": 46.3,
-              "close": 43.1,
-              "return_pct": 0.0,
-              "hit_target": false,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "2855",
-              "name": "統一證",
-              "entry": 47.4,
-              "close": 47.8,
-              "return_pct": 0.84,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "6271",
-              "name": "同欣電",
-              "entry": 208.0,
-              "close": 210.0,
-              "return_pct": 0.96,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "5471",
-              "name": "松翰",
-              "entry": 60.6,
-              "close": 61.5,
-              "return_pct": 1.49,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "1817",
-              "name": "凱撒衛",
-              "entry": 40.25,
-              "close": 40.35,
-              "return_pct": 0.25,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            },
-            {
-              "stock_id": "1301",
-              "name": "台塑",
-              "entry": 60.1,
-              "close": 63.1,
-              "return_pct": 4.99,
-              "hit_target": true,
-              "hit_stoploss": false,
-              "pending": false
-            }
-          ]
-        },
-        "T3": {
-          "label": "T+3",
-          "backtest_date": null,
-          "win_rate": null,
-          "avg_return": null,
-          "pending": true,
-          "stocks": [
-            {
-              "stock_id": "3673",
-              "name": "TPK-KY",
-              "entry": 68.1,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2393",
-              "name": "億光",
-              "entry": 66.8,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2069",
-              "name": "運錩",
-              "entry": 21.8,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1203",
-              "name": "味王",
-              "entry": 46.9,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1339",
-              "name": "昭輝",
-              "entry": 46.3,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2855",
-              "name": "統一證",
-              "entry": 47.4,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "6271",
-              "name": "同欣電",
-              "entry": 208.0,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "5471",
-              "name": "松翰",
-              "entry": 60.6,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1817",
-              "name": "凱撒衛",
-              "entry": 40.25,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1301",
-              "name": "台塑",
-              "entry": 60.1,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            }
-          ]
-        },
-        "T5": {
-          "label": "T+5",
-          "backtest_date": null,
-          "win_rate": null,
-          "avg_return": null,
-          "pending": true,
-          "stocks": [
-            {
-              "stock_id": "3673",
-              "name": "TPK-KY",
-              "entry": 68.1,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2393",
-              "name": "億光",
-              "entry": 66.8,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2069",
-              "name": "運錩",
-              "entry": 21.8,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1203",
-              "name": "味王",
-              "entry": 46.9,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1339",
-              "name": "昭輝",
-              "entry": 46.3,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "2855",
-              "name": "統一證",
-              "entry": 47.4,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "6271",
-              "name": "同欣電",
-              "entry": 208.0,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "5471",
-              "name": "松翰",
-              "entry": 60.6,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1817",
-              "name": "凱撒衛",
-              "entry": 40.25,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            },
-            {
-              "stock_id": "1301",
-              "name": "台塑",
-              "entry": 60.1,
-              "close": null,
-              "return_pct": null,
-              "hit_target": null,
-              "hit_stoploss": null,
-              "pending": true
-            }
-          ]
-        }
-      }
     }
   ],
-  "last_updated": "2026-12-30T01:41:44.974558+08:00",
+  "last_updated": "2026-12-31T01:29:20.696206+08:00",
   "history": [
+    {
+      "date": "2026/12/31",
+      "results": {
+        "2609": {
+          "name": "陽明",
+          "score": 95.78,
+          "close": 62.5
+        },
+        "2618": {
+          "name": "長榮航",
+          "score": 95.71,
+          "close": 47.5
+        },
+        "2010": {
+          "name": "春源",
+          "score": 89.76,
+          "close": 22.25
+        },
+        "6505": {
+          "name": "台塑化",
+          "score": 88.8,
+          "close": 82.1
+        },
+        "2603": {
+          "name": "長榮",
+          "score": 87.85,
+          "close": 269.5
+        },
+        "2637": {
+          "name": "慧洋-KY",
+          "score": 87.12,
+          "close": 92.6
+        },
+        "2385": {
+          "name": "群光",
+          "score": 86.8,
+          "close": 103.0
+        },
+        "2031": {
+          "name": "新光鋼",
+          "score": 86.48,
+          "close": 42.65
+        },
+        "2605": {
+          "name": "新興",
+          "score": 86.44,
+          "close": 32.8
+        },
+        "2615": {
+          "name": "萬海",
+          "score": 86.36,
+          "close": 108.5
+        }
+      }
+    },
     {
       "date": "2026/12/30",
       "results": {
@@ -35490,61 +35545,6 @@
           "name": "台玻",
           "score": 83.92,
           "close": 65.7
-        }
-      }
-    },
-    {
-      "date": "2026/10/06",
-      "results": {
-        "1713": {
-          "name": "國化",
-          "score": 88.69,
-          "close": 45.4
-        },
-        "1476": {
-          "name": "儒鴻",
-          "score": 86.59,
-          "close": 290.0
-        },
-        "2881": {
-          "name": "富邦金",
-          "score": 84.81,
-          "close": 154.5
-        },
-        "6005": {
-          "name": "群益證",
-          "score": 84.33,
-          "close": 32.75
-        },
-        "4755": {
-          "name": "三福化",
-          "score": 83.8,
-          "close": 133.0
-        },
-        "9938": {
-          "name": "百和",
-          "score": 83.43,
-          "close": 39.1
-        },
-        "4766": {
-          "name": "南寶",
-          "score": 82.72,
-          "close": 353.5
-        },
-        "2855": {
-          "name": "統一證",
-          "score": 82.32,
-          "close": 58.5
-        },
-        "2851": {
-          "name": "中再保",
-          "score": 82.26,
-          "close": 46.2
-        },
-        "3622": {
-          "name": "洋華",
-          "score": 82.14,
-          "close": 46.65
         }
       }
     }

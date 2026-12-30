@@ -1,134 +1,24 @@
 {
   "scan_type": "reversal_60min",
-  "scanned_at": "2026-12-30 01:41:45",
+  "scanned_at": "2026-12-31 01:29:21",
   "strategy": "60分K線翻紅底部反轉",
   "description": "篩選日內微跌（尚未翻紅）但60分K出現KD金叉+MACD底部+量縮止跌共振訊號的個股",
   "filter": "日內跌幅 -5.0%~5.0%，最低評分 30",
-  "scanned_count": 1970,
-  "pre_filtered": 951,
-  "qualified_count": 366,
+  "scanned_count": 1951,
+  "pre_filtered": 1045,
+  "qualified_count": 560,
   "stocks": [
     {
-      "stock_id": "2855",
-      "name": "統一證",
-      "sector": "金融保險",
-      "market": "TSE",
-      "score": 65.0,
-      "day_change_pct": 0.42,
-      "entry": 48.25,
-      "target_1": 48.73,
-      "target_2": 49.7,
-      "stop_loss": 46.8,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 44.8,
-          "d": 42.1,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": true,
-          "lower_wick": false,
-          "signal": "量縮止跌",
-          "score": 15
-        },
-        "ma_support": {
-          "dist_ma20": 0.05,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0.42,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 15,
-          "ma_support": 15,
-          "day_position": 10
-        }
-      }
-    },
-    {
-      "stock_id": "1464",
-      "name": "得力",
-      "sector": "紡織纖維",
-      "market": "TSE",
-      "score": 65.0,
-      "day_change_pct": 0.31,
-      "entry": 9.65,
-      "target_1": 9.75,
-      "target_2": 9.94,
-      "stop_loss": 9.36,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 43.2,
-          "d": 41.1,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": true,
-          "lower_wick": false,
-          "signal": "量縮止跌",
-          "score": 15
-        },
-        "ma_support": {
-          "dist_ma20": 0.94,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0.31,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 15,
-          "ma_support": 15,
-          "day_position": 10
-        }
-      }
-    },
-    {
-      "stock_id": "1732",
-      "name": "毛寶",
+      "stock_id": "1712",
+      "name": "興農",
       "sector": "化學工業",
       "market": "TSE",
-      "score": 65.0,
-      "day_change_pct": 0.84,
-      "entry": 23.9,
-      "target_1": 24.14,
-      "target_2": 24.62,
-      "stop_loss": 23.18,
+      "score": 70.0,
+      "day_change_pct": 0.13,
+      "entry": 39.6,
+      "target_1": 40.0,
+      "target_2": 40.79,
+      "stop_loss": 38.41,
       "signals": [
         "KD金叉",
         "量縮止跌",
@@ -137,118 +27,8 @@
       "signal_count": 3,
       "details": {
         "kd": {
-          "k": 28.1,
-          "d": 24.8,
-          "signal": "低位金叉(K<30)",
-          "score": 30
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": true,
-          "lower_wick": true,
-          "signal": "量縮+陽線止跌",
-          "score": 20
-        },
-        "ma_support": {
-          "dist_ma20": -0.01,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0.84,
-          "signal": "跌幅過大",
-          "score": 0
-        },
-        "score_breakdown": {
-          "kd": 30,
-          "macd": 0,
-          "volume": 20,
-          "ma_support": 15,
-          "day_position": 0
-        }
-      }
-    },
-    {
-      "stock_id": "9103",
-      "name": "美德醫療-DR",
-      "sector": "存託憑證",
-      "market": "TSE",
-      "score": 65.0,
-      "day_change_pct": 0.39,
-      "entry": 5.12,
-      "target_1": 5.17,
-      "target_2": 5.27,
-      "stop_loss": 4.97,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 29.6,
-          "d": 28.1,
-          "signal": "低位金叉(K<30)",
-          "score": 30
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": true,
-          "lower_wick": false,
-          "signal": "量縮（仍下跌）",
-          "score": 10
-        },
-        "ma_support": {
-          "dist_ma20": 0.68,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0.39,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 30,
-          "macd": 0,
-          "volume": 10,
-          "ma_support": 15,
-          "day_position": 10
-        }
-      }
-    },
-    {
-      "stock_id": "2105",
-      "name": "正新",
-      "sector": "橡膠工業",
-      "market": "TSE",
-      "score": 60.0,
-      "day_change_pct": 0.54,
-      "entry": 28.1,
-      "target_1": 28.38,
-      "target_2": 28.94,
-      "stop_loss": 27.26,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 36.9,
-          "d": 25.3,
+          "k": 31.3,
+          "d": 19.7,
           "signal": "中低位金叉",
           "score": 25
         },
@@ -265,90 +45,35 @@
           "score": 20
         },
         "ma_support": {
-          "dist_ma20": 0.02,
+          "dist_ma20": 0.09,
           "signal": "緊貼MA20支撐",
           "score": 15
         },
         "day_position": {
-          "change_pct": 0.54,
-          "signal": "跌幅過大",
-          "score": 0
+          "change_pct": 0.13,
+          "signal": "幾乎平盤",
+          "score": 10
         },
         "score_breakdown": {
           "kd": 25,
           "macd": 0,
           "volume": 20,
           "ma_support": 15,
-          "day_position": 0
-        }
-      }
-    },
-    {
-      "stock_id": "2231",
-      "name": "為升",
-      "sector": "汽車工業",
-      "market": "TSE",
-      "score": 55.0,
-      "day_change_pct": -0.25,
-      "entry": 79.5,
-      "target_1": 80.3,
-      "target_2": 81.89,
-      "stop_loss": 77.11,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 23.5,
-          "d": 22.8,
-          "signal": "低位金叉(K<30)",
-          "score": 30
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.56,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": -0.25,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 30,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
           "day_position": 10
         }
       }
     },
     {
-      "stock_id": "6757",
-      "name": "台灣虎航",
-      "sector": "航運業",
+      "stock_id": "2365",
+      "name": "昆盈",
+      "sector": "電腦及週邊設備業",
       "market": "TSE",
-      "score": 50.0,
-      "day_change_pct": -0.38,
-      "entry": 51.8,
-      "target_1": 52.32,
-      "target_2": 53.35,
-      "stop_loss": 50.25,
+      "score": 68.0,
+      "day_change_pct": -0.78,
+      "entry": 25.3,
+      "target_1": 25.55,
+      "target_2": 26.06,
+      "stop_loss": 24.54,
       "signals": [
         "KD金叉",
         "量縮止跌",
@@ -357,7 +82,7 @@
       "signal_count": 3,
       "details": {
         "kd": {
-          "k": 26.0,
+          "k": 28.4,
           "d": 25.5,
           "signal": "低位金叉(K<30)",
           "score": 30
@@ -369,41 +94,41 @@
           "score": 0
         },
         "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
         },
         "ma_support": {
-          "dist_ma20": -1.01,
+          "dist_ma20": -1.03,
           "signal": "輕跌MA20下方",
           "score": 10
         },
         "day_position": {
-          "change_pct": -0.38,
-          "signal": "幾乎平盤",
-          "score": 10
+          "change_pct": -0.78,
+          "signal": "微幅下跌",
+          "score": 8
         },
         "score_breakdown": {
           "kd": 30,
           "macd": 0,
-          "volume": 0,
+          "volume": 20,
           "ma_support": 10,
-          "day_position": 10
+          "day_position": 8
         }
       }
     },
     {
-      "stock_id": "1517",
-      "name": "利奇",
-      "sector": "電機機械",
+      "stock_id": "3321",
+      "name": "同泰",
+      "sector": "電子零組件業",
       "market": "TSE",
-      "score": 50.0,
-      "day_change_pct": 0.5,
-      "entry": 10.15,
-      "target_1": 10.25,
-      "target_2": 10.45,
-      "stop_loss": 9.85,
+      "score": 68.0,
+      "day_change_pct": -0.73,
+      "entry": 13.6,
+      "target_1": 13.74,
+      "target_2": 14.01,
+      "stop_loss": 13.19,
       "signals": [
         "KD金叉",
         "量縮止跌",
@@ -412,8 +137,8 @@
       "signal_count": 3,
       "details": {
         "kd": {
-          "k": 45.4,
-          "d": 37.2,
+          "k": 39.9,
+          "d": 38.7,
           "signal": "中低位金叉",
           "score": 25
         },
@@ -424,41 +149,41 @@
           "score": 0
         },
         "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
         },
         "ma_support": {
-          "dist_ma20": 0.2,
+          "dist_ma20": -0.13,
           "signal": "緊貼MA20支撐",
           "score": 15
         },
         "day_position": {
-          "change_pct": 0.5,
-          "signal": "幾乎平盤",
-          "score": 10
+          "change_pct": -0.73,
+          "signal": "微幅下跌",
+          "score": 8
         },
         "score_breakdown": {
           "kd": 25,
           "macd": 0,
-          "volume": 0,
+          "volume": 20,
           "ma_support": 15,
-          "day_position": 10
+          "day_position": 8
         }
       }
     },
     {
-      "stock_id": "6657",
-      "name": "華安",
-      "sector": "生技醫療業",
+      "stock_id": "1608",
+      "name": "華榮",
+      "sector": "電器電纜",
       "market": "TSE",
-      "score": 50.0,
-      "day_change_pct": -2.38,
-      "entry": 32.85,
-      "target_1": 33.18,
-      "target_2": 33.84,
-      "stop_loss": 31.86,
+      "score": 65.0,
+      "day_change_pct": 0,
+      "entry": 25.5,
+      "target_1": 25.75,
+      "target_2": 26.27,
+      "stop_loss": 24.73,
       "signals": [
         "KD金叉",
         "量縮止跌",
@@ -467,10 +192,285 @@
       "signal_count": 3,
       "details": {
         "kd": {
-          "k": 14.8,
-          "d": 21.2,
-          "signal": "超低位K回升",
+          "k": 58.1,
+          "d": 53.4,
+          "signal": "金叉(K>=50)",
           "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.6,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "1709",
+      "name": "和益",
+      "sector": "化學工業",
+      "market": "TSE",
+      "score": 65.0,
+      "day_change_pct": -0.15,
+      "entry": 32.35,
+      "target_1": 32.67,
+      "target_2": 33.32,
+      "stop_loss": 31.38,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 54.7,
+          "d": 54.1,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.96,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": -0.15,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "1110",
+      "name": "東泥",
+      "sector": "水泥工業",
+      "market": "TSE",
+      "score": 65.0,
+      "day_change_pct": 0,
+      "entry": 15.3,
+      "target_1": 15.45,
+      "target_2": 15.76,
+      "stop_loss": 14.84,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 80.7,
+          "d": 75.5,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 1.44,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "2338",
+      "name": "光罩",
+      "sector": "半導體業",
+      "market": "TSE",
+      "score": 65.0,
+      "day_change_pct": 0.16,
+      "entry": 31.9,
+      "target_1": 32.22,
+      "target_2": 32.86,
+      "stop_loss": 30.94,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 64.4,
+          "d": 64.2,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 1.14,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0.16,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "1215",
+      "name": "卜蜂",
+      "sector": "食品工業",
+      "market": "TSE",
+      "score": 65.0,
+      "day_change_pct": 0.47,
+      "entry": 108.0,
+      "target_1": 109.08,
+      "target_2": 111.24,
+      "stop_loss": 104.76,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 51.6,
+          "d": 51.2,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.88,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0.47,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "1721",
+      "name": "國慶科技",
+      "sector": "化學工業",
+      "market": "TSE",
+      "score": 65.0,
+      "day_change_pct": -0.34,
+      "entry": 14.45,
+      "target_1": 14.59,
+      "target_2": 14.88,
+      "stop_loss": 14.02,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 30.2,
+          "d": 29.3,
+          "signal": "中低位金叉",
+          "score": 25
         },
         "macd": {
           "hist": 0.0,
@@ -485,145 +485,35 @@
           "score": 15
         },
         "ma_support": {
-          "dist_ma20": -1.65,
-          "signal": "輕跌MA20下方",
-          "score": 10
+          "dist_ma20": 0.7,
+          "signal": "緊貼MA20支撐",
+          "score": 15
         },
         "day_position": {
-          "change_pct": -2.38,
-          "signal": "小幅下跌",
-          "score": 5
+          "change_pct": -0.34,
+          "signal": "幾乎平盤",
+          "score": 10
         },
         "score_breakdown": {
-          "kd": 20,
+          "kd": 25,
           "macd": 0,
           "volume": 15,
-          "ma_support": 10,
-          "day_position": 5
-        }
-      }
-    },
-    {
-      "stock_id": "1337",
-      "name": "再生-KY",
-      "sector": "塑膠工業",
-      "market": "TSE",
-      "score": 48.0,
-      "day_change_pct": -0.57,
-      "entry": 3.48,
-      "target_1": 3.51,
-      "target_2": 3.58,
-      "stop_loss": 3.38,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 41.6,
-          "d": 41.5,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.88,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": -0.57,
-          "signal": "微幅下跌",
-          "score": 8
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 8
-        }
-      }
-    },
-    {
-      "stock_id": "2834",
-      "name": "臺企銀",
-      "sector": "金融保險",
-      "market": "TSE",
-      "score": 45.0,
-      "day_change_pct": 0,
-      "entry": 15.45,
-      "target_1": 15.6,
-      "target_2": 15.91,
-      "stop_loss": 14.99,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 19.9,
-          "d": 16.7,
-          "signal": "超低位K回升",
-          "score": 20
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.63,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 20,
-          "macd": 0,
-          "volume": 0,
           "ma_support": 15,
           "day_position": 10
         }
       }
     },
     {
-      "stock_id": "2608",
-      "name": "嘉里大榮",
-      "sector": "航運業",
+      "stock_id": "0056",
+      "name": "元大高股息",
+      "sector": "",
       "market": "TSE",
-      "score": 45.0,
-      "day_change_pct": -0.37,
-      "entry": 26.85,
-      "target_1": 27.12,
-      "target_2": 27.66,
-      "stop_loss": 26.04,
+      "score": 65.0,
+      "day_change_pct": 0.31,
+      "entry": 45.76,
+      "target_1": 46.22,
+      "target_2": 47.13,
+      "stop_loss": 44.39,
       "signals": [
         "KD金叉",
         "量縮止跌",
@@ -632,9 +522,9 @@
       "signal_count": 3,
       "details": {
         "kd": {
-          "k": 12.9,
-          "d": 18.2,
-          "signal": "超低位K回升",
+          "k": 81.5,
+          "d": 80.3,
+          "signal": "金叉(K>=50)",
           "score": 20
         },
         "macd": {
@@ -644,434 +534,51 @@
           "score": 0
         },
         "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.51,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": -0.37,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 20,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 10
-        }
-      }
-    },
-    {
-      "stock_id": "2029",
-      "name": "盛餘",
-      "sector": "鋼鐵工業",
-      "market": "TSE",
-      "score": 45.0,
-      "day_change_pct": -0.23,
-      "entry": 21.75,
-      "target_1": 21.97,
-      "target_2": 22.4,
-      "stop_loss": 21.1,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 17.7,
-          "d": 25.2,
-          "signal": "超低位K回升",
-          "score": 20
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.43,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": -0.23,
-          "signal": "幾乎平盤",
-          "score": 10
-        },
-        "score_breakdown": {
-          "kd": 20,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 10
-        }
-      }
-    },
-    {
-      "stock_id": "1402",
-      "name": "遠東新",
-      "sector": "紡織纖維",
-      "market": "TSE",
-      "score": 45.0,
-      "day_change_pct": -1.51,
-      "entry": 26.1,
-      "target_1": 26.36,
-      "target_2": 26.88,
-      "stop_loss": 25.32,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 33.1,
-          "d": 30.4,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.41,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": -1.51,
-          "signal": "小幅下跌",
-          "score": 5
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 5
-        }
-      }
-    },
-    {
-      "stock_id": "6782",
-      "name": "視陽",
-      "sector": "生技醫療業",
-      "market": "TSE",
-      "score": 43.0,
-      "day_change_pct": -0.86,
-      "entry": 346.5,
-      "target_1": 349.96,
-      "target_2": 356.89,
-      "stop_loss": 336.11,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 40.4,
-          "d": 36.5,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -1.63,
-          "signal": "輕跌MA20下方",
-          "score": 10
-        },
-        "day_position": {
-          "change_pct": -0.86,
-          "signal": "微幅下跌",
-          "score": 8
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 10,
-          "day_position": 8
-        }
-      }
-    },
-    {
-      "stock_id": "3380",
-      "name": "明泰",
-      "sector": "通信網路業",
-      "market": "TSE",
-      "score": 40.0,
-      "day_change_pct": 0.81,
-      "entry": 31.0,
-      "target_1": 31.31,
-      "target_2": 31.93,
-      "stop_loss": 30.07,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 38.4,
-          "d": 37.1,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": 0.27,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 0.81,
-          "signal": "跌幅過大",
-          "score": 0
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 0
-        }
-      }
-    },
-    {
-      "stock_id": "2347",
-      "name": "聯強",
-      "sector": "電子通路業",
-      "market": "TSE",
-      "score": 40.0,
-      "day_change_pct": 1.09,
-      "entry": 74.1,
-      "target_1": 74.84,
-      "target_2": 76.32,
-      "stop_loss": 71.88,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 33.9,
-          "d": 30.8,
-          "signal": "中低位金叉",
-          "score": 25
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -0.98,
-          "signal": "緊貼MA20支撐",
-          "score": 15
-        },
-        "day_position": {
-          "change_pct": 1.09,
-          "signal": "跌幅過大",
-          "score": 0
-        },
-        "score_breakdown": {
-          "kd": 25,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 15,
-          "day_position": 0
-        }
-      }
-    },
-    {
-      "stock_id": "2542",
-      "name": "興富發",
-      "sector": "建材營造",
-      "market": "TSE",
-      "score": 30.0,
-      "day_change_pct": 1.21,
-      "entry": 37.65,
-      "target_1": 38.03,
-      "target_2": 38.78,
-      "stop_loss": 36.52,
-      "signals": [
-        "KD金叉",
-        "量縮止跌",
-        "MA20支撐"
-      ],
-      "signal_count": 3,
-      "details": {
-        "kd": {
-          "k": 17.9,
-          "d": 19.7,
-          "signal": "超低位K回升",
-          "score": 20
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
-          "lower_wick": false,
-          "signal": "無量縮訊號",
-          "score": 0
-        },
-        "ma_support": {
-          "dist_ma20": -1.52,
-          "signal": "輕跌MA20下方",
-          "score": 10
-        },
-        "day_position": {
-          "change_pct": 1.21,
-          "signal": "跌幅過大",
-          "score": 0
-        },
-        "score_breakdown": {
-          "kd": 20,
-          "macd": 0,
-          "volume": 0,
-          "ma_support": 10,
-          "day_position": 0
-        }
-      }
-    },
-    {
-      "stock_id": "5880",
-      "name": "合庫金",
-      "sector": "金融保險",
-      "market": "TSE",
-      "score": 63.0,
-      "day_change_pct": 0.21,
-      "entry": 24.3,
-      "target_1": 24.54,
-      "target_2": 25.03,
-      "stop_loss": 23.57,
-      "signals": [
-        "KD金叉",
-        "MA20支撐"
-      ],
-      "signal_count": 2,
-      "details": {
-        "kd": {
-          "k": 29.9,
-          "d": 24.1,
-          "signal": "低位金叉(K<30)",
-          "score": 30
-        },
-        "macd": {
-          "hist": 0.0,
-          "dif": 0.0,
-          "signal": "無MACD底部訊號",
-          "score": 0
-        },
-        "volume": {
-          "shrink": false,
+          "shrink": true,
           "lower_wick": true,
-          "signal": "陽線止跌",
-          "score": 8
+          "signal": "量縮+陽線止跌",
+          "score": 20
         },
         "ma_support": {
-          "dist_ma20": -0.44,
+          "dist_ma20": 1.44,
           "signal": "緊貼MA20支撐",
           "score": 15
         },
         "day_position": {
-          "change_pct": 0.21,
+          "change_pct": 0.31,
           "signal": "幾乎平盤",
           "score": 10
         },
         "score_breakdown": {
-          "kd": 30,
+          "kd": 20,
           "macd": 0,
-          "volume": 8,
+          "volume": 20,
           "ma_support": 15,
           "day_position": 10
         }
       }
     },
     {
-      "stock_id": "5269",
-      "name": "祥碩",
-      "sector": "半導體業",
+      "stock_id": "2231",
+      "name": "為升",
+      "sector": "汽車工業",
       "market": "TSE",
-      "score": 63.0,
-      "day_change_pct": -0.41,
-      "entry": 1210.0,
-      "target_1": 1222.1,
-      "target_2": 1246.3,
-      "stop_loss": 1173.7,
+      "score": 65.0,
+      "day_change_pct": -2.01,
+      "entry": 77.9,
+      "target_1": 78.68,
+      "target_2": 80.24,
+      "stop_loss": 75.56,
       "signals": [
         "KD金叉",
-        "量縮止跌"
+        "量縮止跌",
+        "MA20支撐"
       ],
-      "signal_count": 2,
+      "signal_count": 3,
       "details": {
         "kd": {
-          "k": 20.8,
-          "d": 15.0,
+          "k": 16.3,
+          "d": 15.7,
           "signal": "低位金叉(K<30)",
           "score": 30
         },
@@ -1088,21 +595,516 @@
           "score": 20
         },
         "ma_support": {
-          "dist_ma20": -5.34,
-          "signal": "距MA20過遠",
-          "score": 3
+          "dist_ma20": -1.65,
+          "signal": "輕跌MA20下方",
+          "score": 10
         },
         "day_position": {
-          "change_pct": -0.41,
-          "signal": "幾乎平盤",
-          "score": 10
+          "change_pct": -2.01,
+          "signal": "小幅下跌",
+          "score": 5
         },
         "score_breakdown": {
           "kd": 30,
           "macd": 0,
           "volume": 20,
-          "ma_support": 3,
+          "ma_support": 10,
+          "day_position": 5
+        }
+      }
+    },
+    {
+      "stock_id": "4934",
+      "name": "太極",
+      "sector": "光電業",
+      "market": "TSE",
+      "score": 60.0,
+      "day_change_pct": 1.35,
+      "entry": 11.25,
+      "target_1": 11.36,
+      "target_2": 11.59,
+      "stop_loss": 10.91,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 44.3,
+          "d": 44.0,
+          "signal": "中低位金叉",
+          "score": 25
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.11,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 1.35,
+          "signal": "跌幅過大",
+          "score": 0
+        },
+        "score_breakdown": {
+          "kd": 25,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 0
+        }
+      }
+    },
+    {
+      "stock_id": "9911",
+      "name": "櫻花",
+      "sector": "貿易百貨",
+      "market": "TSE",
+      "score": 55.0,
+      "day_change_pct": 0.62,
+      "entry": 81.0,
+      "target_1": 81.81,
+      "target_2": 83.43,
+      "stop_loss": 78.57,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 72.0,
+          "d": 70.3,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.83,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0.62,
+          "signal": "跌幅過大",
+          "score": 0
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 0
+        }
+      }
+    },
+    {
+      "stock_id": "1612",
+      "name": "宏泰",
+      "sector": "電器電纜",
+      "market": "TSE",
+      "score": 55.0,
+      "day_change_pct": 0.72,
+      "entry": 27.95,
+      "target_1": 28.23,
+      "target_2": 28.79,
+      "stop_loss": 27.11,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 61.7,
+          "d": 60.2,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": true,
+          "lower_wick": true,
+          "signal": "量縮+陽線止跌",
+          "score": 20
+        },
+        "ma_support": {
+          "dist_ma20": 0.09,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0.72,
+          "signal": "跌幅過大",
+          "score": 0
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 20,
+          "ma_support": 15,
+          "day_position": 0
+        }
+      }
+    },
+    {
+      "stock_id": "2633",
+      "name": "台灣高鐵",
+      "sector": "航運業",
+      "market": "TSE",
+      "score": 50.0,
+      "day_change_pct": -0.2,
+      "entry": 24.85,
+      "target_1": 25.1,
+      "target_2": 25.6,
+      "stop_loss": 24.1,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 36.4,
+          "d": 35.8,
+          "signal": "中低位金叉",
+          "score": 25
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": 0.01,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": -0.2,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 25,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
           "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "2528",
+      "name": "皇普",
+      "sector": "建材營造",
+      "market": "TSE",
+      "score": 45.0,
+      "day_change_pct": 1.76,
+      "entry": 17.3,
+      "target_1": 17.47,
+      "target_2": 17.82,
+      "stop_loss": 16.78,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 27.7,
+          "d": 26.0,
+          "signal": "低位金叉(K<30)",
+          "score": 30
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": -0.66,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 1.76,
+          "signal": "跌幅過大",
+          "score": 0
+        },
+        "score_breakdown": {
+          "kd": 30,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
+          "day_position": 0
+        }
+      }
+    },
+    {
+      "stock_id": "1733",
+      "name": "五鼎",
+      "sector": "生技醫療業",
+      "market": "TSE",
+      "score": 45.0,
+      "day_change_pct": 0.31,
+      "entry": 32.1,
+      "target_1": 32.42,
+      "target_2": 33.06,
+      "stop_loss": 31.14,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 64.2,
+          "d": 60.0,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": 0.75,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 0.31,
+          "signal": "幾乎平盤",
+          "score": 10
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
+          "day_position": 10
+        }
+      }
+    },
+    {
+      "stock_id": "7855",
+      "name": "和運租車",
+      "sector": "",
+      "market": "TSE",
+      "score": 43.0,
+      "day_change_pct": -0.9,
+      "entry": 38.7,
+      "target_1": 39.09,
+      "target_2": 39.86,
+      "stop_loss": 37.54,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 18.7,
+          "d": 19.9,
+          "signal": "超低位K回升",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": -0.67,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": -0.9,
+          "signal": "微幅下跌",
+          "score": 8
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
+          "day_position": 8
+        }
+      }
+    },
+    {
+      "stock_id": "1722",
+      "name": "台肥",
+      "sector": "化學工業",
+      "market": "TSE",
+      "score": 43.0,
+      "day_change_pct": -0.57,
+      "entry": 35.15,
+      "target_1": 35.5,
+      "target_2": 36.2,
+      "stop_loss": 34.1,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 17.9,
+          "d": 15.1,
+          "signal": "超低位K回升",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": -0.79,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": -0.57,
+          "signal": "微幅下跌",
+          "score": 8
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
+          "day_position": 8
+        }
+      }
+    },
+    {
+      "stock_id": "3588",
+      "name": "通嘉",
+      "sector": "半導體業",
+      "market": "TSE",
+      "score": 35.0,
+      "day_change_pct": 1.07,
+      "entry": 42.6,
+      "target_1": 43.03,
+      "target_2": 43.88,
+      "stop_loss": 41.32,
+      "signals": [
+        "KD金叉",
+        "量縮止跌",
+        "MA20支撐"
+      ],
+      "signal_count": 3,
+      "details": {
+        "kd": {
+          "k": 55.8,
+          "d": 51.4,
+          "signal": "金叉(K>=50)",
+          "score": 20
+        },
+        "macd": {
+          "hist": 0.0,
+          "dif": 0.0,
+          "signal": "無MACD底部訊號",
+          "score": 0
+        },
+        "volume": {
+          "shrink": false,
+          "lower_wick": false,
+          "signal": "無量縮訊號",
+          "score": 0
+        },
+        "ma_support": {
+          "dist_ma20": 1.25,
+          "signal": "緊貼MA20支撐",
+          "score": 15
+        },
+        "day_position": {
+          "change_pct": 1.07,
+          "signal": "跌幅過大",
+          "score": 0
+        },
+        "score_breakdown": {
+          "kd": 20,
+          "macd": 0,
+          "volume": 0,
+          "ma_support": 15,
+          "day_position": 0
         }
       }
     }
@@ -1113,16 +1115,16 @@
     "count": 15,
     "stocks": [
       {
-        "stock_id": "7780",
-        "name": "大研生醫*",
-        "sector": "食品工業",
+        "stock_id": "9938",
+        "name": "百和",
+        "sector": "其他",
         "market": "TSE",
-        "score": 52.0,
-        "prev_day_change_pct": -0.75,
-        "current_price": 13.25,
-        "target_1": 13.38,
-        "target_2": 13.78,
-        "stop_loss": 12.79,
+        "score": 72.0,
+        "prev_day_change_pct": -0.66,
+        "current_price": 30.15,
+        "target_1": 30.45,
+        "target_2": 31.36,
+        "stop_loss": 29.09,
         "signals": [
           "KD底部金叉",
           "量縮止跌",
@@ -1132,8 +1134,338 @@
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 20.4,
-            "d": 21.5,
+            "k": 15.4,
+            "d": 11.3,
+            "signal": "尾盤超低位金叉(K<30)",
+            "score": 30.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": -0.9,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.66,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 30.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "2377",
+        "name": "微星",
+        "sector": "電腦及週邊設備業",
+        "market": "TSE",
+        "score": 64.0,
+        "prev_day_change_pct": -0.78,
+        "current_price": 126.5,
+        "target_1": 127.77,
+        "target_2": 131.56,
+        "stop_loss": 122.07,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 45.0,
+            "d": 43.7,
+            "signal": "尾盤低位金叉(K<50)",
+            "score": 22.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": -0.89,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.78,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 22.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "6715",
+        "name": "嘉基",
+        "sector": "電子零組件業",
+        "market": "TSE",
+        "score": 64.0,
+        "prev_day_change_pct": -1.11,
+        "current_price": 178.0,
+        "target_1": 179.78,
+        "target_2": 185.12,
+        "stop_loss": 171.77,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 40.7,
+            "d": 35.5,
+            "signal": "尾盤低位金叉(K<50)",
+            "score": 22.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": 0.01,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -1.11,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 22.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "4552",
+        "name": "力達-KY",
+        "sector": "電機機械",
+        "market": "TSE",
+        "score": 59.0,
+        "prev_day_change_pct": -0.92,
+        "current_price": 10.75,
+        "target_1": 10.86,
+        "target_2": 11.18,
+        "stop_loss": 10.37,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 41.4,
+            "d": 40.6,
+            "signal": "尾盤低位金叉(K<50)",
+            "score": 22.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+陽線止跌",
+            "score": 15.0
+          },
+          "ma_support": {
+            "dist_ma20": -0.83,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.92,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 22.0,
+            "macd": 0.0,
+            "volume": 15.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "6128",
+        "name": "上福",
+        "sector": "電腦及週邊設備業",
+        "market": "TSE",
+        "score": 59.0,
+        "prev_day_change_pct": -0.63,
+        "current_price": 15.85,
+        "target_1": 16.01,
+        "target_2": 16.48,
+        "stop_loss": 15.3,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 38.2,
+            "d": 33.1,
+            "signal": "尾盤低位金叉(K<50)",
+            "score": 22.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+陽線止跌",
+            "score": 15.0
+          },
+          "ma_support": {
+            "dist_ma20": 0.38,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.63,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 22.0,
+            "macd": 0.0,
+            "volume": 15.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "1903",
+        "name": "士紙",
+        "sector": "造紙工業",
+        "market": "TSE",
+        "score": 59.0,
+        "prev_day_change_pct": -0.87,
+        "current_price": 40.1,
+        "target_1": 40.5,
+        "target_2": 41.7,
+        "stop_loss": 38.7,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 32.5,
+            "d": 32.0,
+            "signal": "尾盤低位金叉(K<50)",
+            "score": 22.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+陽線止跌",
+            "score": 15.0
+          },
+          "ma_support": {
+            "dist_ma20": 0.29,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.87,
+            "signal": "小跌蓄積",
+            "score": 7.0
+          },
+          "score_breakdown": {
+            "kd": 22.0,
+            "macd": 0.0,
+            "volume": 15.0,
+            "ma_support": 15.0,
+            "day_position": 7.0
+          }
+        }
+      },
+      {
+        "stock_id": "1515",
+        "name": "力山",
+        "sector": "電機機械",
+        "market": "TSE",
+        "score": 55.0,
+        "prev_day_change_pct": -2.14,
+        "current_price": 22.85,
+        "target_1": 23.08,
+        "target_2": 23.76,
+        "stop_loss": 22.05,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 18.9,
+            "d": 25.1,
             "signal": "K超低位底部蓄積",
             "score": 10.0
           },
@@ -1149,12 +1481,177 @@
             "score": 20.0
           },
           "ma_support": {
-            "dist_ma20": -0.26,
+            "dist_ma20": 0.2,
             "signal": "緊貼MA20支撐",
             "score": 15.0
           },
           "day_position": {
-            "change_pct": -0.75,
+            "change_pct": -2.14,
+            "signal": "洗盤式下跌（翻紅潛力最高）",
+            "score": 10.0
+          },
+          "score_breakdown": {
+            "kd": 10.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 10.0
+          }
+        }
+      },
+      {
+        "stock_id": "4555",
+        "name": "氣立",
+        "sector": "電機機械",
+        "market": "TSE",
+        "score": 55.0,
+        "prev_day_change_pct": -2.29,
+        "current_price": 38.45,
+        "target_1": 38.83,
+        "target_2": 39.99,
+        "stop_loss": 37.1,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 18.2,
+            "d": 31.1,
+            "signal": "K超低位底部蓄積",
+            "score": 10.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": 0.21,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -2.29,
+            "signal": "洗盤式下跌（翻紅潛力最高）",
+            "score": 10.0
+          },
+          "score_breakdown": {
+            "kd": 10.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 10.0
+          }
+        }
+      },
+      {
+        "stock_id": "6515",
+        "name": "穎崴",
+        "sector": "半導體業",
+        "market": "TSE",
+        "score": 55.0,
+        "prev_day_change_pct": -3.82,
+        "current_price": 2645.0,
+        "target_1": 2671.45,
+        "target_2": 2750.8,
+        "stop_loss": 2552.42,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 24.7,
+            "d": 30.2,
+            "signal": "K超低位底部蓄積",
+            "score": 10.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": -0.76,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -3.82,
+            "signal": "洗盤式下跌（翻紅潛力最高）",
+            "score": 10.0
+          },
+          "score_breakdown": {
+            "kd": 10.0,
+            "macd": 0.0,
+            "volume": 20.0,
+            "ma_support": 15.0,
+            "day_position": 10.0
+          }
+        }
+      },
+      {
+        "stock_id": "3049",
+        "name": "精金",
+        "sector": "光電業",
+        "market": "TSE",
+        "score": 52.0,
+        "prev_day_change_pct": -0.82,
+        "current_price": 9.71,
+        "target_1": 9.81,
+        "target_2": 10.1,
+        "stop_loss": 9.37,
+        "signals": [
+          "KD底部金叉",
+          "量縮止跌",
+          "MA20支撐"
+        ],
+        "signal_count": 3,
+        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
+        "details": {
+          "kd": {
+            "k": 19.4,
+            "d": 19.5,
+            "signal": "K超低位底部蓄積",
+            "score": 10.0
+          },
+          "macd": {
+            "hist": 0.0,
+            "dif": 0.0,
+            "signal": "無MACD底部訊號",
+            "score": 0.0
+          },
+          "volume": {
+            "shrink": true,
+            "signal": "量縮+收盤強勢反撲",
+            "score": 20.0
+          },
+          "ma_support": {
+            "dist_ma20": -0.75,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
+          },
+          "day_position": {
+            "change_pct": -0.82,
             "signal": "小跌蓄積",
             "score": 7.0
           },
@@ -1168,16 +1665,16 @@
         }
       },
       {
-        "stock_id": "6838",
-        "name": "台新藥",
-        "sector": "生技醫療業",
+        "stock_id": "2365",
+        "name": "昆盈",
+        "sector": "電腦及週邊設備業",
         "market": "TSE",
-        "score": 43.0,
-        "prev_day_change_pct": -3.05,
-        "current_price": 19.1,
-        "target_1": 19.29,
-        "target_2": 19.86,
-        "stop_loss": 18.43,
+        "score": 52.0,
+        "prev_day_change_pct": -0.78,
+        "current_price": 25.3,
+        "target_1": 25.55,
+        "target_2": 26.31,
+        "stop_loss": 24.41,
         "signals": [
           "KD底部金叉",
           "量縮止跌",
@@ -1187,175 +1684,10 @@
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 21.0,
-            "d": 39.5,
-            "signal": "K超低位底部蓄積",
-            "score": 10.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮（收盤偏弱）",
-            "score": 8.0
-          },
-          "ma_support": {
-            "dist_ma20": -0.51,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -3.05,
-            "signal": "洗盤式下跌（翻紅潛力最高）",
-            "score": 10.0
-          },
-          "score_breakdown": {
-            "kd": 10.0,
-            "macd": 0.0,
-            "volume": 8.0,
-            "ma_support": 15.0,
-            "day_position": 10.0
-          }
-        }
-      },
-      {
-        "stock_id": "9802",
-        "name": "鈺齊-KY",
-        "sector": "運動休閒",
-        "market": "TSE",
-        "score": 40.0,
-        "prev_day_change_pct": -1.5,
-        "current_price": 65.8,
-        "target_1": 66.46,
-        "target_2": 68.43,
-        "stop_loss": 63.5,
-        "signals": [
-          "KD底部金叉",
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 3,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 14.6,
-            "d": 30.3,
-            "signal": "K超低位底部蓄積",
-            "score": 10.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮（收盤偏弱）",
-            "score": 8.0
-          },
-          "ma_support": {
-            "dist_ma20": -0.95,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -1.5,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 10.0,
-            "macd": 0.0,
-            "volume": 8.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "2911",
-        "name": "麗嬰房",
-        "sector": "貿易百貨",
-        "market": "TSE",
-        "score": 40.0,
-        "prev_day_change_pct": -1.71,
-        "current_price": 4.61,
-        "target_1": 4.66,
-        "target_2": 4.79,
-        "stop_loss": 4.45,
-        "signals": [
-          "KD底部金叉",
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 3,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 18.7,
-            "d": 29.2,
-            "signal": "K超低位底部蓄積",
-            "score": 10.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮（收盤偏弱）",
-            "score": 8.0
-          },
-          "ma_support": {
-            "dist_ma20": 0.14,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -1.71,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 10.0,
-            "macd": 0.0,
-            "volume": 8.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "3702",
-        "name": "大聯大",
-        "sector": "電子通路業",
-        "market": "TSE",
-        "score": 35.0,
-        "prev_day_change_pct": -3.78,
-        "current_price": 91.7,
-        "target_1": 92.62,
-        "target_2": 95.37,
-        "stop_loss": 88.49,
-        "signals": [
-          "KD底部金叉",
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 3,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 22.2,
-            "d": 43.4,
-            "signal": "K超低位底部蓄積",
-            "score": 10.0
+            "k": 28.4,
+            "d": 25.5,
+            "signal": "尾盤超低位金叉(K<30)",
+            "score": 30.0
           },
           "macd": {
             "hist": 0.0,
@@ -1369,99 +1701,46 @@
             "score": 0.0
           },
           "ma_support": {
-            "dist_ma20": 0.68,
+            "dist_ma20": -0.84,
             "signal": "緊貼MA20支撐",
             "score": 15.0
           },
           "day_position": {
-            "change_pct": -3.78,
-            "signal": "洗盤式下跌（翻紅潛力最高）",
-            "score": 10.0
-          },
-          "score_breakdown": {
-            "kd": 10.0,
-            "macd": 0.0,
-            "volume": 0.0,
-            "ma_support": 15.0,
-            "day_position": 10.0
-          }
-        }
-      },
-      {
-        "stock_id": "9136",
-        "name": "巨騰-DR",
-        "sector": "存託憑證",
-        "market": "TSE",
-        "score": 52.0,
-        "prev_day_change_pct": -0.71,
-        "current_price": 9.73,
-        "target_1": 9.83,
-        "target_2": 10.12,
-        "stop_loss": 9.39,
-        "signals": [
-          "KD底部金叉",
-          "量縮止跌"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 28.8,
-            "d": 27.8,
-            "signal": "尾盤超低位金叉(K<30)",
-            "score": 30.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+陽線止跌",
-            "score": 15.0
-          },
-          "ma_support": {
-            "dist_ma20": null,
-            "signal": "",
-            "score": 0.0
-          },
-          "day_position": {
-            "change_pct": -0.71,
+            "change_pct": -0.78,
             "signal": "小跌蓄積",
             "score": 7.0
           },
           "score_breakdown": {
             "kd": 30.0,
             "macd": 0.0,
-            "volume": 15.0,
-            "ma_support": 0.0,
+            "volume": 0.0,
+            "ma_support": 15.0,
             "day_position": 7.0
           }
         }
       },
       {
-        "stock_id": "6657",
-        "name": "華安",
-        "sector": "生技醫療業",
+        "stock_id": "1528",
+        "name": "恩德",
+        "sector": "電機機械",
         "market": "TSE",
         "score": 52.0,
-        "prev_day_change_pct": -2.38,
-        "current_price": 32.85,
-        "target_1": 33.18,
-        "target_2": 34.16,
-        "stop_loss": 31.7,
+        "prev_day_change_pct": -1.58,
+        "current_price": 18.7,
+        "target_1": 18.89,
+        "target_2": 19.45,
+        "stop_loss": 18.05,
         "signals": [
           "KD底部金叉",
-          "量縮止跌"
+          "量縮止跌",
+          "MA20支撐"
         ],
-        "signal_count": 2,
+        "signal_count": 3,
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 17.2,
-            "d": 25.4,
+            "k": 22.3,
+            "d": 30.0,
             "signal": "K超低位底部蓄積",
             "score": 10.0
           },
@@ -1477,315 +1756,46 @@
             "score": 20.0
           },
           "ma_support": {
-            "dist_ma20": -1.35,
-            "signal": "跌破MA20但接近",
-            "score": 12.0
+            "dist_ma20": -0.57,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
           },
           "day_position": {
-            "change_pct": -2.38,
-            "signal": "洗盤式下跌（翻紅潛力最高）",
-            "score": 10.0
+            "change_pct": -1.58,
+            "signal": "小跌蓄積",
+            "score": 7.0
           },
           "score_breakdown": {
             "kd": 10.0,
             "macd": 0.0,
             "volume": 20.0,
-            "ma_support": 12.0,
-            "day_position": 10.0
+            "ma_support": 15.0,
+            "day_position": 7.0
           }
         }
       },
       {
-        "stock_id": "6472",
-        "name": "保瑞",
+        "stock_id": "1762",
+        "name": "中化生",
         "sector": "生技醫療業",
         "market": "TSE",
-        "score": 46.0,
-        "prev_day_change_pct": -4.84,
-        "current_price": 354.0,
-        "target_1": 357.54,
-        "target_2": 368.16,
-        "stop_loss": 341.61,
+        "score": 47.0,
+        "prev_day_change_pct": -0.68,
+        "current_price": 29.15,
+        "target_1": 29.44,
+        "target_2": 30.32,
+        "stop_loss": 28.13,
         "signals": [
           "KD底部金叉",
-          "量縮止跌"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 9.9,
-            "d": 15.6,
-            "signal": "K超低位底部蓄積",
-            "score": 10.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+收盤強勢反撲",
-            "score": 20.0
-          },
-          "ma_support": {
-            "dist_ma20": -3.58,
-            "signal": "跌破MA20偏遠",
-            "score": 6.0
-          },
-          "day_position": {
-            "change_pct": -4.84,
-            "signal": "洗盤式下跌（翻紅潛力最高）",
-            "score": 10.0
-          },
-          "score_breakdown": {
-            "kd": 10.0,
-            "macd": 0.0,
-            "volume": 20.0,
-            "ma_support": 6.0,
-            "day_position": 10.0
-          }
-        }
-      },
-      {
-        "stock_id": "2382",
-        "name": "廣達",
-        "sector": "電腦及週邊設備業",
-        "market": "TSE",
-        "score": 42.0,
-        "prev_day_change_pct": -1.18,
-        "current_price": 292.0,
-        "target_1": 294.92,
-        "target_2": 303.68,
-        "stop_loss": 281.78,
-        "signals": [
           "量縮止跌",
           "MA20支撐"
         ],
-        "signal_count": 2,
+        "signal_count": 3,
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 56.2,
-            "d": 47.5,
-            "signal": "無KD底部訊號",
-            "score": 0.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+收盤強勢反撲",
-            "score": 20.0
-          },
-          "ma_support": {
-            "dist_ma20": 0.77,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -1.18,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 0.0,
-            "macd": 0.0,
-            "volume": 20.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "2101",
-        "name": "南港",
-        "sector": "橡膠工業",
-        "market": "TSE",
-        "score": 42.0,
-        "prev_day_change_pct": -0.6,
-        "current_price": 24.95,
-        "target_1": 25.2,
-        "target_2": 25.95,
-        "stop_loss": 24.08,
-        "signals": [
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 36.3,
-            "d": 43.1,
-            "signal": "無KD底部訊號",
-            "score": 0.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+收盤強勢反撲",
-            "score": 20.0
-          },
-          "ma_support": {
-            "dist_ma20": -0.47,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -0.6,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 0.0,
-            "macd": 0.0,
-            "volume": 20.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "3705",
-        "name": "永信",
-        "sector": "生技醫療業",
-        "market": "TSE",
-        "score": 42.0,
-        "prev_day_change_pct": -0.52,
-        "current_price": 57.1,
-        "target_1": 57.67,
-        "target_2": 59.38,
-        "stop_loss": 55.1,
-        "signals": [
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 34.3,
-            "d": 44.3,
-            "signal": "無KD底部訊號",
-            "score": 0.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+收盤強勢反撲",
-            "score": 20.0
-          },
-          "ma_support": {
-            "dist_ma20": -0.12,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -0.52,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 0.0,
-            "macd": 0.0,
-            "volume": 20.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "3024",
-        "name": "憶聲",
-        "sector": "光電業",
-        "market": "TSE",
-        "score": 42.0,
-        "prev_day_change_pct": -0.5,
-        "current_price": 10.0,
-        "target_1": 10.1,
-        "target_2": 10.4,
-        "stop_loss": 9.65,
-        "signals": [
-          "量縮止跌",
-          "MA20支撐"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 37.1,
-            "d": 37.7,
-            "signal": "無KD底部訊號",
-            "score": 0.0
-          },
-          "macd": {
-            "hist": 0.0,
-            "dif": 0.0,
-            "signal": "無MACD底部訊號",
-            "score": 0.0
-          },
-          "volume": {
-            "shrink": true,
-            "signal": "量縮+收盤強勢反撲",
-            "score": 20.0
-          },
-          "ma_support": {
-            "dist_ma20": -0.64,
-            "signal": "緊貼MA20支撐",
-            "score": 15.0
-          },
-          "day_position": {
-            "change_pct": -0.5,
-            "signal": "小跌蓄積",
-            "score": 7.0
-          },
-          "score_breakdown": {
-            "kd": 0.0,
-            "macd": 0.0,
-            "volume": 20.0,
-            "ma_support": 15.0,
-            "day_position": 7.0
-          }
-        }
-      },
-      {
-        "stock_id": "9939",
-        "name": "宏全",
-        "sector": "其他",
-        "market": "TSE",
-        "score": 38.0,
-        "prev_day_change_pct": -1.11,
-        "current_price": 134.0,
-        "target_1": 135.34,
-        "target_2": 139.36,
-        "stop_loss": 129.31,
-        "signals": [
-          "KD底部金叉",
-          "量縮止跌"
-        ],
-        "signal_count": 2,
-        "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
-        "details": {
-          "kd": {
-            "k": 14.2,
-            "d": 21.1,
+            "k": 11.3,
+            "d": 20.0,
             "signal": "K超低位底部蓄積",
             "score": 10.0
           },
@@ -1801,12 +1811,12 @@
             "score": 15.0
           },
           "ma_support": {
-            "dist_ma20": -2.26,
-            "signal": "跌破MA20偏遠",
-            "score": 6.0
+            "dist_ma20": -0.15,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
           },
           "day_position": {
-            "change_pct": -1.11,
+            "change_pct": -0.68,
             "signal": "小跌蓄積",
             "score": 7.0
           },
@@ -1814,32 +1824,33 @@
             "kd": 10.0,
             "macd": 0.0,
             "volume": 15.0,
-            "ma_support": 6.0,
+            "ma_support": 15.0,
             "day_position": 7.0
           }
         }
       },
       {
-        "stock_id": "2530",
-        "name": "華建",
-        "sector": "建材營造",
+        "stock_id": "2908",
+        "name": "特力",
+        "sector": "貿易百貨",
         "market": "TSE",
-        "score": 38.0,
-        "prev_day_change_pct": -1.45,
-        "current_price": 17.05,
-        "target_1": 17.22,
-        "target_2": 17.73,
-        "stop_loss": 16.45,
+        "score": 47.0,
+        "prev_day_change_pct": -0.92,
+        "current_price": 21.6,
+        "target_1": 21.82,
+        "target_2": 22.46,
+        "stop_loss": 20.84,
         "signals": [
           "KD底部金叉",
-          "量縮止跌"
+          "量縮止跌",
+          "MA20支撐"
         ],
-        "signal_count": 2,
+        "signal_count": 3,
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 11.6,
-            "d": 12.2,
+            "k": 24.0,
+            "d": 32.6,
             "signal": "K超低位底部蓄積",
             "score": 10.0
           },
@@ -1855,12 +1866,12 @@
             "score": 15.0
           },
           "ma_support": {
-            "dist_ma20": -2.63,
-            "signal": "跌破MA20偏遠",
-            "score": 6.0
+            "dist_ma20": -0.74,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
           },
           "day_position": {
-            "change_pct": -1.45,
+            "change_pct": -0.92,
             "signal": "小跌蓄積",
             "score": 7.0
           },
@@ -1868,32 +1879,33 @@
             "kd": 10.0,
             "macd": 0.0,
             "volume": 15.0,
-            "ma_support": 6.0,
+            "ma_support": 15.0,
             "day_position": 7.0
           }
         }
       },
       {
-        "stock_id": "1795",
-        "name": "美時",
-        "sector": "生技醫療業",
+        "stock_id": "7710",
+        "name": "東擎科技",
+        "sector": "",
         "market": "TSE",
-        "score": 38.0,
-        "prev_day_change_pct": -5.36,
-        "current_price": 159.0,
-        "target_1": 160.59,
-        "target_2": 165.36,
-        "stop_loss": 153.44,
+        "score": 43.0,
+        "prev_day_change_pct": -3.14,
+        "current_price": 139.0,
+        "target_1": 140.39,
+        "target_2": 144.56,
+        "stop_loss": 134.13,
         "signals": [
           "KD底部金叉",
-          "量縮止跌"
+          "量縮止跌",
+          "MA20支撐"
         ],
-        "signal_count": 2,
+        "signal_count": 3,
         "strategy_note": "昨日尾盤底部共振，明日開盤可能跳空翻紅",
         "details": {
           "kd": {
-            "k": 8.7,
-            "d": 19.2,
+            "k": 24.5,
+            "d": 37.9,
             "signal": "K超低位底部蓄積",
             "score": 10.0
           },
@@ -1905,24 +1917,24 @@
           },
           "volume": {
             "shrink": true,
-            "signal": "量縮+陽線止跌",
-            "score": 15.0
+            "signal": "量縮（收盤偏弱）",
+            "score": 8.0
           },
           "ma_support": {
-            "dist_ma20": -9.23,
-            "signal": "距MA20過遠",
-            "score": 3.0
+            "dist_ma20": 1.0,
+            "signal": "緊貼MA20支撐",
+            "score": 15.0
           },
           "day_position": {
-            "change_pct": -5.36,
+            "change_pct": -3.14,
             "signal": "洗盤式下跌（翻紅潛力最高）",
             "score": 10.0
           },
           "score_breakdown": {
             "kd": 10.0,
             "macd": 0.0,
-            "volume": 15.0,
-            "ma_support": 3.0,
+            "volume": 8.0,
+            "ma_support": 15.0,
             "day_position": 10.0
           }
         }
