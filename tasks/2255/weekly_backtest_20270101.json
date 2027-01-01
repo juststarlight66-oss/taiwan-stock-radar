@@ -1,0 +1,279 @@
+{
+  "report_date": "20270101",
+  "report_type": "weekly_backtest",
+  "generated_at": "2027-01-01T14:51:11+08:00",
+  "week_ending": "2027-01-01",
+  "scan_days_this_week": [
+    "20270101"
+  ],
+  "summary": {
+    "total_recommendations": 10,
+    "scanned_stocks": 1958,
+    "top_sectors": [],
+    "avg_score": 84.98
+  },
+  "power_combo_indicators": {
+    "description": "三燈號指標 - T+N 追蹤框架",
+    "t1_win_rate": 33.3,
+    "t1_samples": 15,
+    "t3_win_rate": null,
+    "t3_samples": 0,
+    "t5_win_rate": null,
+    "t5_samples": 0,
+    "avg_t5_return": null,
+    "stop_loss_triggers": 0,
+    "note": "基於 36 筆歷史推薦的 T+N 追蹤數據"
+  },
+  "weekly_top10": [
+    {
+      "stock_id": "8487",
+      "name": "愛爾達-創",
+      "entry_date": "20270101",
+      "entry_price": 63.0,
+      "stop_loss": 60.48,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 89.98,
+      "close": 63.0,
+      "change_pct": 9.57,
+      "sector": "電子商務",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "6689",
+      "name": "伊雲谷",
+      "entry_date": "20270101",
+      "entry_price": 76.4,
+      "stop_loss": 73.34,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 85.86,
+      "close": 76.4,
+      "change_pct": 9.93,
+      "sector": "電子商務",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2471",
+      "name": "資通",
+      "entry_date": "20270101",
+      "entry_price": 110.5,
+      "stop_loss": 106.08,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 85.57,
+      "close": 110.5,
+      "change_pct": 9.95,
+      "sector": "資訊服務業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2610",
+      "name": "華航",
+      "entry_date": "20270101",
+      "entry_price": 22.1,
+      "stop_loss": 21.22,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 85.09,
+      "close": 22.1,
+      "change_pct": 4.49,
+      "sector": "航運業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "1319",
+      "name": "東陽",
+      "entry_date": "20270101",
+      "entry_price": 79.7,
+      "stop_loss": 76.51,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 84.91,
+      "close": 79.7,
+      "change_pct": 5.28,
+      "sector": "汽車工業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "3617",
+      "name": "碩天",
+      "entry_date": "20270101",
+      "entry_price": 222.0,
+      "stop_loss": 213.12,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 84.76,
+      "close": 222.0,
+      "change_pct": 1.83,
+      "sector": "其他電子業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "3622",
+      "name": "洋華",
+      "entry_date": "20270101",
+      "entry_price": 43.4,
+      "stop_loss": 41.66,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 84.41,
+      "close": 43.4,
+      "change_pct": 4.58,
+      "sector": "光電業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "4736",
+      "name": "泰博",
+      "entry_date": "20270101",
+      "entry_price": 128.0,
+      "stop_loss": 122.88,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 84.09,
+      "close": 128.0,
+      "change_pct": 6.22,
+      "sector": "生技醫療業",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "1618",
+      "name": "合機",
+      "entry_date": "20270101",
+      "entry_price": 32.15,
+      "stop_loss": 30.86,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 82.74,
+      "close": 32.15,
+      "change_pct": 3.88,
+      "sector": "電器電纜",
+      "sector_boost": 0
+    },
+    {
+      "stock_id": "2451",
+      "name": "創見",
+      "entry_date": "20270101",
+      "entry_price": 309.0,
+      "stop_loss": 296.64,
+      "stop_loss_pct": 4.0,
+      "t1": {
+        "pct": null,
+        "win": null
+      },
+      "t3": {
+        "pct": null,
+        "win": null
+      },
+      "t5": {
+        "pct": null,
+        "win": null
+      },
+      "total_score": 82.44,
+      "close": 309.0,
+      "change_pct": 2.66,
+      "sector": "半導體業",
+      "sector_boost": 0
+    }
+  ]
+}
